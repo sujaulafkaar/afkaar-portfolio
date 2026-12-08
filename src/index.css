@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #faf7fc;
+    --bg-surface: #ffffff;
+    --bg-elevated: #f3ecfa;
+    --border-subtle: rgba(113, 55, 168, 0.16);
+    --border-strong: rgba(113, 55, 168, 0.34);
+    --text-primary: #21102f;
+    --text-secondary: #4e3b63;
+    --text-muted: #6f5b84;
+    --accent-violet: #7137a8;
+    --accent-lavender: #d8b4fe;
+    --accent-butter: #f5df91;
+    --accent-butter-ink: #21102f;
+  }
+
+  .dark {
+    --bg-canvas: #130c1b;
+    --bg-surface: #1b1126;
+    --bg-elevated: #21102f;
+    --border-subtle: rgba(216, 180, 254, 0.14);
+    --border-strong: rgba(245, 223, 145, 0.32);
+    --text-primary: #faf7fc;
+    --text-secondary: #d7c7e8;
+    --text-muted: #a690be;
+    --accent-violet: #7137a8;
+    --accent-lavender: #d8b4fe;
+    --accent-butter: #f5df91;
+    --accent-butter-ink: #21102f;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 280ms ease, color 280ms ease;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f5df91;
+    outline-offset: 3px;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Luxury architectural grid texture */
+.bg-luxury-grid {
+  background-image:
+    linear-gradient(to right, rgba(113, 55, 168, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(113, 55, 168, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.dark .bg-luxury-grid {
+  background-image:
+    linear-gradient(to right, rgba(216, 180, 254, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 180, 254, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 55, 168, 0.45);
+  border-radius: 9999px;
+  border: 2px solid var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 223, 145, 0.75);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
