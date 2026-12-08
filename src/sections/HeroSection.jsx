@@ -98,7 +98,7 @@ export default function HeroSection() {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-transparent px-4 py-3.5 text-sm font-semibold text-[#7137A8] transition-colors hover:bg-[#7137A8]/10 hover:text-[#21102F] dark:text-[#D8B4FE] dark:hover:bg-[#21102F] dark:hover:text-[#F5DF91]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#7137A8]/25 bg-[#F3ECFA]/80 px-6 py-3.5 text-sm font-semibold text-[#21102F] transition-all hover:-translate-y-0.5 hover:border-[#7137A8] hover:bg-[#D8B4FE]/35 dark:border-[#D8B4FE]/25 dark:bg-[#1B1126]/80 dark:text-[#FAF7FC] dark:hover:border-[#F5DF91] dark:hover:text-[#F5DF91]"
               >
                 <span>Contact Me</span>
               </a>

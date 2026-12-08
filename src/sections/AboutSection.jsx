@@ -53,7 +53,7 @@ export default function AboutSection() {
                   Education
                 </p>
                 <p className="mt-0.5 text-sm font-bold text-[#21102F] dark:text-[#FAF7FC]">
-                  HNDIT (2024–2026)
+                  HNDIT Graduate (2024–2026)
                 </p>
               </div>
 

@@ -65,13 +65,13 @@ export default function ProjectsSection({ onSelectProject }) {
               >
                 <div>
                   {/* Card Top Meta */}
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono-tech rounded-full border border-[#7137A8]/25 bg-[#F3ECFA] px-3 py-1 text-[11px] font-bold tracking-wider text-[#7137A8] dark:border-[#F5DF91]/30 dark:bg-[#21102F] dark:text-[#F5DF91]">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-mono-tech shrink-0 whitespace-nowrap rounded-full border border-[#7137A8]/25 bg-[#F3ECFA] px-3 py-1 text-[11px] font-bold tracking-wider text-[#7137A8] dark:border-[#F5DF91]/30 dark:bg-[#21102F] dark:text-[#F5DF91]">
                       PROJECT {project.number}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#6F5B84] dark:text-[#A690BE]">
-                      <Lock className="h-3 w-3" aria-hidden="true" />
-                      {project.repositoryStatus}
+                    <span className="inline-flex items-center justify-end gap-1 text-right text-[11px] font-medium leading-tight text-[#6F5B84] dark:text-[#A690BE]">
+                      <Lock className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      <span>{project.repositoryStatus}</span>
                     </span>
                   </div>
 

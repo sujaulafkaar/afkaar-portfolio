@@ -169,7 +169,7 @@ export const PROJECTS = [
     id: 'library-management',
     number: '03',
     title: 'Library Management System',
-    category: 'Academic Web Application',
+    category: 'Academic Project',
     filterTags: ['all', 'academic'],
     summary:
       'An academic web application focused on structured library records and book management, supporting organized catalog tracking and lending record administration.',
